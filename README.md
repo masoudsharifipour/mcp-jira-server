@@ -104,6 +104,14 @@ Add the following to your Claude Desktop configuration file:
   }
 }
 ```
+### For Codex
+
+```bash
+codex mcp add jira \
+  --env JIRA_BASE_URL=https://jira.domain.com \
+  --env JIRA_PAT=your-personal-access-token-here \
+  -- npx -y mcp-jira-server
+```
 
 ### For VS Code with MCP
 
